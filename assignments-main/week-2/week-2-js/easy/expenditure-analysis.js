@@ -14,6 +14,7 @@
 */
 
 function calculateTotalSpentByCategory(transactions) {
+  int n = transactions.length;
   return [];
 }
 
