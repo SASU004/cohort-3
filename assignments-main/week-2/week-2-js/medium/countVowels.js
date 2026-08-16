@@ -6,7 +6,12 @@
 */
 
 function countVowels(str) {
-    // Your code here
+    let count = 0 ;
+    str.split('').forEach(char => {
+      if('aeiouAEIOU'.includes(char))count++;
+      
+    });
+    return count;
 }
 
 module.exports = countVowels;
