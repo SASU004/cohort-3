@@ -5,6 +5,23 @@
 // Try to do an expensive operation below the file read and see how it affects the output. 
 // Make the expensive operation more and more expensive and see how it affects the output. 
 
+// const fs = require("fs")
+
+// fs.readFile("a.txt","utf-8",(err,data)=>{
+//     if (err) {
+//     console.log(err);
+//     return;
+// }
+// console.log(data);
+// });
+
+// console.log("runs")
+
+
+//fs.readFile("a.txt", "utf-8", (err, data) => {
+    // "Read a.txt and, when you're done reading it, run this function.
+
+
 const fs = require("fs")
 
 fs.readFile("a.txt","utf-8",(err,data)=>{
@@ -17,6 +34,7 @@ console.log(data);
 
 console.log("runs")
 
+let counter= 0 ;
+for( let i =0 ;i<10000000000;i++){counter+=i;}
 
-//fs.readFile("a.txt", "utf-8", (err, data) => {
-    // "Read a.txt and, when you're done reading it, run this function.
+console.log("expensive")
