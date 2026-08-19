@@ -9,7 +9,7 @@ function update(){
     console.log(counter);
 
     setTimeout(() => {
-        update
+        update();
     }, 1000);
 }
 
