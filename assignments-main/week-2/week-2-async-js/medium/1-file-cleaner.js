@@ -44,3 +44,9 @@ fs.readFile("a.txt", "utf-8", (err, data) => {
         console.log("File cleaned");
     });
 });
+
+
+// data.replace(/\s+/g, " ")    
+// means:
+
+// Find every sequence of one or more whitespace characters and replace each sequence with exactly one space.
