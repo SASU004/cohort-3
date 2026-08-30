@@ -5,16 +5,18 @@
  * Compare it with the results from 3-promise-all.js
  */
 
-function wait1(t) {
-
+function wait1(time) {
+    return new Promise(resolve => setTimeout(resolve, time*1000));
 }
 
-function wait2(t) {
-
+// Placeholder wait function
+function wait2(time) {
+    return new Promise(resolve => setTimeout(resolve, time*1000));
 }
 
-function wait3(t) {
-
+// Placeholder wait function
+function wait3(time) {
+    return new Promise(resolve => setTimeout(resolve, time*1000));
 }
 
 function calculateTime(t1, t2, t3) {
