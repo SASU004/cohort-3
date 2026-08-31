@@ -28,6 +28,9 @@ async function calculateTime(t1, t2, t3) {
 //    this gives me my current time 
   
     await Promise.all([wait1(t1), wait2(t2), wait3(t3)]);
+    // all fucntions called 
+    //  they resolve 1 by 1  so 
+    // we wait till everyone of them resolved 
 //   time eventually goes on 
     const totalTime = Date.now() - startTime;
     // curren time - start time that i stored 
