@@ -24,11 +24,13 @@ function wait3(t) {
 
 async function calculateTime(t1, t2, t3) {
  
-   const startTime = Date.now();
+   const startTime = Date.now(); 
+//    this gives me my current time 
   
     await Promise.all([wait1(t1), wait2(t2), wait3(t3)]);
-  
+//   time eventually goes on 
     const totalTime = Date.now() - startTime;
+    // curren time - start time that i stored 
     return totalTime;
 }
 
