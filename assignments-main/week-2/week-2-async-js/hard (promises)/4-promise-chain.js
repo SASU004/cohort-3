@@ -5,11 +5,6 @@
  * Compare it with the results from 3-promise-all.js
  */
 
-/*
- * Write 3 different functions that return promises that resolve after t1, t2, and t3 seconds respectively.
- * Write a function that uses the 3 functions to wait for all 3 promises to resolve using Promise.all,
- * Return a promise.all which return the time in milliseconds it takes to complete the entire operation.
- */
 
 function wait1(time) {
     return new Promise(resolve => setTimeout(resolve, time*1000));
@@ -25,8 +20,8 @@ function wait3(time) {
     return new Promise(resolve => setTimeout(resolve, time*1000));
 }
 
-function calculateTime(t1, t2, t3) {
-    let start = new Date();
+function calculateTime(t1, t2, t3) {// this is user input timines 
+    let start = new Date(); //curr time
 
     return call(t1, t2, t3)
         .then(function () {
