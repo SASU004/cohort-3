@@ -45,6 +45,14 @@ class Calculator {
     return this.result;
   }
 
+  calculate(expression){
+    const data = expression.replace(/\s/g,"");
+     for (let i = 0; i < data.length; i++) {
+
+      console.log(data[i]);
+     }
+  }
+
 }
 
 module.exports = Calculator;
