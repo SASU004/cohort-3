@@ -23,15 +23,15 @@ function wait3(time) {
 function calculateTime(t1, t2, t3) {// this is user input timines 
     let start = new Date(); //curr time
 
-    return call(t1, t2, t3)
+    return call(t1, t2, t3)// call the call fucntion 
         .then(function () {
-            let end = new Date();
-            return end.getTime() - start.getTime();
+            let end = new Date();//then record the finish time 
+            return end.getTime() - start.getTime();//then get the difference
         });
 }
 
-function call(t1, t2, t3) {
-    return wait1(t1)
+function call(t1, t2, t3) {//gets the values 
+    return wait1(t1)//call wait 1 and so on ...
         .then(function () {
             return wait2(t2);
         })
