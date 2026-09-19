@@ -1,10 +1,12 @@
 import { quizData } from "./data.js";
 const question = document.querySelector(".question")
 const options = document.querySelectorAll(".option")
+const submit = document.querySelector(".submit");
+const result = document.querySelector(".result");
 
 let questionNumber = 0;
 let selectedAnswer = null;
-
+let score = 0;
 function loadQuestion() {
     const currentQuestion = quizData[questionNumber];
 
@@ -31,9 +33,45 @@ options.forEach((option) => {
         option.classList.add("selected");
 
         selectedAnswer = option.classList[0];
-            
+
         console.log(selectedAnswer);
     });
+});
+
+
+
+submit.addEventListener("click", () => {
+    const currentQuestion = quizData[questionNumber];
+
+    if (currentQuestion.correct === selectedAnswer) {
+        score++;
+        console.log("Correct");
+    } else {
+        console.log("Wrong");
+    }
+
+    console.log("Score:", score);
+
+    questionNumber++;
+    selectedAnswer = null;
+
+    options.forEach((option) => {
+        option.classList.remove("selected");
+    });
+
+    if (questionNumber < quizData.length) {
+        loadQuestion();
+    } else {
+       question.style.display = "none";
+
+        options.forEach((option) => {
+            option.style.display = "none";
+        });
+
+        submit.style.display = "none";
+
+        result.innerHTML = `Your score is ${score}/${quizData.length}`;
+    }
 });
 
 loadQuestion();
