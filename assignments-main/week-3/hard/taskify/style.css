@@ -1,0 +1,290 @@
+/* Selects every HTML element */
+* {
+    margin: 0; /* Removes default outer spacing */
+    padding: 0; /* Removes default inner spacing */
+    box-sizing: border-box; /* Includes padding and border in element dimensions */
+    font-family: Arial, sans-serif; /* Sets default font */
+}
+
+/* Styles the entire webpage */
+body {
+    background-color: #f5f6fa; /* Sets light grey background */
+    color: #252525; /* Sets default text colour */
+    min-height: 100vh; /* Makes body at least screen height */
+}
+
+/* Website header */
+header {
+    background-color: white; /* Sets white background */
+    padding: 22px 40px; /* Adds internal spacing */
+    border-bottom: 1px solid #eaeaea; /* Adds a subtle bottom border */
+}
+
+/* Header content */
+.header-content {
+    max-width: 1200px; /* Limits maximum width */
+    margin: auto; /* Centres header content */
+}
+
+/* Website logo */
+header h1 {
+    font-size: 28px; /* Sets logo size */
+    color: #5146e5; /* Sets purple colour */
+    margin-bottom: 5px; /* Adds space below logo */
+}
+
+/* Small dot after logo */
+header h1 span {
+    color: #ff8b5e; /* Sets orange colour */
+}
+
+/* Header description */
+header p {
+    font-size: 13px; /* Sets smaller text */
+    color: #888; /* Sets grey colour */
+}
+
+/* Main container */
+.container {
+    max-width: 1200px; /* Limits container width */
+    margin: 35px auto; /* Centres container */
+    padding: 0 25px; /* Adds horizontal spacing */
+}
+
+/* Task creation section */
+.add-task-section {
+    background-color: white; /* Sets white background */
+    padding: 25px; /* Adds internal spacing */
+    border-radius: 12px; /* Rounds corners */
+    margin-bottom: 30px; /* Adds space below section */
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04); /* Adds subtle shadow */
+}
+
+/* Section heading */
+.section-heading h2 {
+    font-size: 21px; /* Sets heading size */
+    margin-bottom: 7px; /* Adds space below heading */
+}
+
+/* Section description */
+.section-heading p {
+    font-size: 13px; /* Sets description size */
+    color: #888; /* Sets grey text */
+    margin-bottom: 20px; /* Adds space below description */
+}
+
+/* Input and button container */
+.task-input-container {
+    display: flex; /* Places input and button side by side */
+    gap: 12px; /* Adds space between elements */
+}
+
+/* Task input */
+.task-input-container input {
+    flex: 1; /* Makes input occupy remaining space */
+    padding: 13px; /* Adds internal spacing */
+    border: 1px solid #ddd; /* Adds light border */
+    border-radius: 7px; /* Rounds corners */
+    font-size: 14px; /* Sets text size */
+    outline: none; /* Removes default outline */
+}
+
+/* Input focus effect */
+.task-input-container input:focus {
+    border-color: #5146e5; /* Changes border colour */
+}
+
+/* Add task button */
+button {
+    background-color: #5146e5; /* Sets purple background */
+    color: white; /* Makes text white */
+    border: none; /* Removes default border */
+    padding: 13px 22px; /* Adds internal spacing */
+    border-radius: 7px; /* Rounds corners */
+    font-size: 14px; /* Sets text size */
+    font-weight: bold; /* Makes text bold */
+    cursor: pointer; /* Shows pointer on hover */
+    transition: 0.2s; /* Makes hover smooth */
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #3930b8; /* Darkens button */
+}
+
+/* Main Kanban board */
+.board {
+    display: grid; /* Uses CSS Grid */
+    grid-template-columns: repeat(3, 1fr); /* Creates three equal columns */
+    gap: 20px; /* Adds space between columns */
+    align-items: start; /* Aligns columns at the top */
+}
+
+/* Individual board column */
+.column {
+    background-color: #ebedf3; /* Sets light grey background */
+    border-radius: 12px; /* Rounds corners */
+    padding: 16px; /* Adds internal spacing */
+    min-height: 400px; /* Gives columns minimum height */
+}
+
+/* Column header */
+.column-header {
+    display: flex; /* Places title and count side by side */
+    justify-content: space-between; /* Pushes count to the right */
+    align-items: center; /* Vertically aligns elements */
+    margin-bottom: 18px; /* Adds space below header */
+}
+
+/* Column title container */
+.column-title {
+    display: flex; /* Places dot and title side by side */
+    align-items: center; /* Vertically aligns elements */
+    gap: 9px; /* Adds space between dot and title */
+}
+
+/* Column heading */
+.column-title h3 {
+    font-size: 15px; /* Sets heading size */
+}
+
+/* Status indicator */
+.status-dot {
+    width: 9px; /* Sets dot width */
+    height: 9px; /* Sets dot height */
+    border-radius: 50%; /* Makes it circular */
+}
+
+/* To Do indicator */
+.todo-dot {
+    background-color: #5189ef; /* Sets blue colour */
+}
+
+/* In Progress indicator */
+.progress-dot {
+    background-color: #f5a623; /* Sets orange colour */
+}
+
+/* Completed indicator */
+.completed-dot {
+    background-color: #35b879; /* Sets green colour */
+}
+
+/* Task count badge */
+.task-count {
+    background-color: white; /* Sets white background */
+    padding: 4px 10px; /* Adds internal spacing */
+    border-radius: 15px; /* Rounds badge */
+    font-size: 12px; /* Sets smaller font */
+    color: #666; /* Sets grey text */
+}
+
+/* Container holding tasks */
+.task-list {
+    min-height: 300px; /* Provides enough area for dropping tasks */
+    border-radius: 8px; /* Rounds corners */
+    transition: background-color 0.2s; /* Smooth background transition */
+}
+
+/* Highlights column when a task is dragged over it */
+.task-list.drag-over {
+    background-color: #dcdcfb; /* Changes background to light purple */
+}
+
+/* Individual task card */
+.task-card {
+    background-color: white; /* Sets white background */
+    padding: 16px; /* Adds internal spacing */
+    border-radius: 9px; /* Rounds corners */
+    margin-bottom: 12px; /* Adds space between tasks */
+    box-shadow: 0 2px 7px rgba(0, 0, 0, 0.04); /* Adds subtle shadow */
+    cursor: grab; /* Shows grab cursor */
+    border: 1px solid #eee; /* Adds light border */
+}
+
+/* Changes cursor while dragging */
+.task-card:active {
+    cursor: grabbing; /* Shows grabbing cursor */
+}
+
+/* Task card title */
+.task-card h4 {
+    font-size: 14px; /* Sets task title size */
+    font-weight: 600; /* Makes title slightly bold */
+    line-height: 1.5; /* Improves readability */
+    overflow-wrap: anywhere; /* Prevents long text from overflowing */
+}
+
+/* Task card bottom section */
+.task-footer {
+    display: flex; /* Places date and delete button side by side */
+    justify-content: space-between; /* Pushes elements apart */
+    align-items: center; /* Vertically aligns elements */
+    margin-top: 14px; /* Adds space above footer */
+}
+
+/* Small task category label */
+.task-tag {
+    font-size: 11px; /* Sets small text */
+    color: #5146e5; /* Sets purple text */
+    background-color: #eeedff; /* Sets light purple background */
+    padding: 5px 9px; /* Adds internal spacing */
+    border-radius: 5px; /* Rounds corners */
+}
+
+/* Delete button */
+.delete-btn {
+    background: none; /* Removes background */
+    color: #999; /* Sets grey colour */
+    padding: 4px 8px; /* Adds internal spacing */
+    font-size: 17px; /* Sets icon size */
+    border-radius: 5px; /* Rounds corners */
+}
+
+/* Delete button hover effect */
+.delete-btn:hover {
+    background-color: #ffe8e8; /* Sets light red background */
+    color: #e44; /* Changes icon colour */
+}
+
+/* Empty column message */
+.empty-message {
+    text-align: center; /* Centres text */
+    color: #999; /* Sets grey text */
+    font-size: 13px; /* Sets text size */
+    padding: 30px 5px; /* Adds spacing */
+}
+
+/* Mobile responsiveness */
+@media (max-width: 850px) {
+
+    .board {
+        grid-template-columns: 1fr; /* Stacks columns vertically */
+    }
+
+    .column {
+        min-height: 200px; /* Reduces minimum height */
+    }
+
+}
+
+/* Smaller mobile screens */
+@media (max-width: 500px) {
+
+    header {
+        padding: 20px; /* Reduces header spacing */
+    }
+
+    .container {
+        padding: 0 15px; /* Reduces horizontal spacing */
+    }
+
+    .task-input-container {
+        flex-direction: column; /* Stacks input and button */
+    }
+
+    .task-input-container button {
+        width: 100%; /* Makes button full width */
+    }
+
+}

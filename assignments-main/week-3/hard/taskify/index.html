@@ -1,0 +1,158 @@
+<!DOCTYPE html> <!-- Tells the browser that we are using HTML5 -->
+<html lang="en"> <!-- Root element of our webpage -->
+
+<head> <!-- Contains webpage information -->
+
+    <meta charset="UTF-8"> <!-- Supports different characters -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Makes website responsive -->
+
+    <title>Taskify - Task Manager</title> <!-- Browser tab title -->
+
+    <link rel="stylesheet" href="style.css"> <!-- Connects our CSS file -->
+
+</head> <!-- End of head -->
+
+
+<body> <!-- Visible webpage content starts here -->
+
+    <header> <!-- Website header -->
+
+        <div class="header-content"> <!-- Groups header elements -->
+
+            <h1>Taskify<span>.</span></h1> <!-- Website logo -->
+
+            <p>Organise your work. Get things done.</p> <!-- Header description -->
+
+        </div>
+
+    </header> <!-- End of header -->
+
+
+    <main class="container"> <!-- Main application container -->
+
+
+        <!-- SECTION 1: Add new tasks -->
+
+        <section class="add-task-section"> <!-- Task creation section -->
+
+            <div class="section-heading"> <!-- Heading container -->
+
+                <h2>Add a New Task</h2> <!-- Section heading -->
+
+                <p>Create a task and organise it on your board.</p> <!-- Section description -->
+
+            </div>
+
+
+            <div class="task-input-container"> <!-- Contains input and button -->
+
+                <input
+                    type="text"
+                    id="task-input"
+                    placeholder="What needs to be done?"
+                > <!-- Takes the task name from the user -->
+
+                <button id="add-task-btn">+ Add Task</button> <!-- Adds the task -->
+
+            </div>
+
+        </section> <!-- End of task creation section -->
+
+
+        <!-- SECTION 2: Task board -->
+
+        <section class="board"> <!-- Main Kanban board -->
+
+
+            <!-- COLUMN 1: TO DO -->
+
+            <div class="column" id="todo-column"> <!-- To Do column -->
+
+                <div class="column-header"> <!-- Column heading -->
+
+                    <div class="column-title"> <!-- Groups title and indicator -->
+
+                        <span class="status-dot todo-dot"></span> <!-- Blue status indicator -->
+
+                        <h3>To Do</h3> <!-- Column title -->
+
+                    </div>
+
+                    <span class="task-count" id="todo-count">0</span> <!-- Number of tasks -->
+
+                </div>
+
+                <div class="task-list" id="todo-list" data-status="todo"> <!-- Tasks will appear here -->
+
+                    <p class="empty-message">No tasks yet</p> <!-- Default empty message -->
+
+                </div>
+
+            </div> <!-- End of To Do column -->
+
+
+            <!-- COLUMN 2: IN PROGRESS -->
+
+            <div class="column" id="progress-column"> <!-- In Progress column -->
+
+                <div class="column-header"> <!-- Column heading -->
+
+                    <div class="column-title"> <!-- Groups title and indicator -->
+
+                        <span class="status-dot progress-dot"></span> <!-- Orange status indicator -->
+
+                        <h3>In Progress</h3> <!-- Column title -->
+
+                    </div>
+
+                    <span class="task-count" id="progress-count">0</span> <!-- Number of tasks -->
+
+                </div>
+
+                <div class="task-list" id="progress-list" data-status="progress"> <!-- Tasks will appear here -->
+
+                    <p class="empty-message">No tasks yet</p> <!-- Default empty message -->
+
+                </div>
+
+            </div> <!-- End of In Progress column -->
+
+
+            <!-- COLUMN 3: COMPLETED -->
+
+            <div class="column" id="completed-column"> <!-- Completed column -->
+
+                <div class="column-header"> <!-- Column heading -->
+
+                    <div class="column-title"> <!-- Groups title and indicator -->
+
+                        <span class="status-dot completed-dot"></span> <!-- Green status indicator -->
+
+                        <h3>Completed</h3> <!-- Column title -->
+
+                    </div>
+
+                    <span class="task-count" id="completed-count">0</span> <!-- Number of tasks -->
+
+                </div>
+
+                <div class="task-list" id="completed-list" data-status="completed"> <!-- Tasks will appear here -->
+
+                    <p class="empty-message">No tasks yet</p> <!-- Default empty message -->
+
+                </div>
+
+            </div> <!-- End of Completed column -->
+
+
+        </section> <!-- End of Kanban board -->
+
+
+    </main> <!-- End of main container -->
+
+
+    <script src="script.js"></script> <!-- Connects our JavaScript file -->
+
+</body> <!-- End of body -->
+
+</html> <!-- End of HTML document -->
