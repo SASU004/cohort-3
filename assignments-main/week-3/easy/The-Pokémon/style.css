@@ -1,0 +1,199 @@
+/* Selects every HTML element */
+* {
+    margin: 0; /* Removes default outer spacing */
+    padding: 0; /* Removes default inner spacing */
+    box-sizing: border-box; /* Includes padding and border in element dimensions */
+    font-family: Arial, sans-serif; /* Sets the default font */
+}
+
+/* Styles the entire webpage */
+body {
+    background-color: #f4f5f9; /* Sets light grey background */
+    color: #222; /* Sets default text colour */
+    min-height: 100vh; /* Makes body at least as tall as the screen */
+}
+
+/* Styles the header */
+header {
+    background-color: #ef5350; /* Sets red background */
+    color: white; /* Makes header text white */
+    text-align: center; /* Aligns text to the centre */
+    padding: 30px 15px; /* Adds 30px vertical and 15px horizontal spacing */
+}
+
+/* Styles the main heading */
+header h1 {
+    font-size: 36px; /* Sets heading size */
+    margin-bottom: 8px; /* Adds space below heading */
+}
+
+/* Styles the header description */
+header p {
+    font-size: 15px; /* Sets paragraph font size */
+}
+
+/* Main content container */
+.container {
+    max-width: 1100px; /* Prevents container from becoming too wide */
+    margin: 35px auto; /* Adds vertical spacing and centres the container */
+    padding: 0 20px; /* Adds horizontal spacing */
+}
+
+/* Input section containing number, dropdown and button */
+.controls {
+    background-color: white; /* Sets white background */
+    padding: 25px; /* Adds space inside the section */
+    border-radius: 12px; /* Rounds the corners */
+
+    display: flex; /* Places children in a flexible layout */
+    justify-content: center; /* Centres children horizontally */
+    align-items: end; /* Aligns children at the bottom */
+    gap: 20px; /* Adds space between children */
+    flex-wrap: wrap; /* Moves elements to the next line if necessary */
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08); /* Adds a subtle shadow */
+}
+
+/* Groups each label with its input */
+.input-group {
+    display: flex; /* Uses flexbox */
+    flex-direction: column; /* Places label above input */
+    gap: 8px; /* Adds space between label and input */
+}
+
+/* Styles input labels */
+.input-group label {
+    font-weight: bold; /* Makes labels bold */
+    font-size: 14px; /* Sets label size */
+}
+
+/* Styles number input and dropdown */
+input, select {
+    padding: 12px; /* Adds internal spacing */
+    width: 200px; /* Sets element width */
+    border: 1px solid #ccc; /* Adds a light grey border */
+    border-radius: 6px; /* Rounds corners */
+    font-size: 15px; /* Sets text size */
+    outline: none; /* Removes default browser outline */
+}
+
+/* Changes border when input is selected */
+input:focus, select:focus {
+    border-color: #ef5350; /* Changes border to red */
+}
+
+/* Styles the search button */
+button {
+    padding: 12px 25px; /* Adds internal spacing */
+    background-color: #ef5350; /* Sets red background */
+    color: white; /* Makes text white */
+    border: none; /* Removes default border */
+    border-radius: 6px; /* Rounds corners */
+    font-size: 15px; /* Sets text size */
+    font-weight: bold; /* Makes text bold */
+    cursor: pointer; /* Changes cursor to pointer */
+    transition: 0.2s; /* Makes hover animation smooth */
+}
+
+/* Changes button appearance when mouse hovers over it */
+button:hover {
+    background-color: #d93636; /* Makes button darker */
+}
+
+/* Styles loading, error and success messages */
+#message {
+    text-align: center; /* Centres the message */
+    margin: 25px 0; /* Adds vertical spacing */
+    font-size: 16px; /* Sets text size */
+    color: #555; /* Sets text colour */
+}
+
+/* Container holding all Pokémon cards */
+#pokemon-container {
+    display: grid; /* Uses CSS Grid */
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* Automatically adjusts number of columns */
+    gap: 25px; /* Adds space between cards */
+    margin-top: 25px; /* Adds space above cards */
+}
+
+/* Styles each individual Pokémon card */
+.pokemon-card {
+    background-color: white; /* Sets card background */
+    border-radius: 12px; /* Rounds card corners */
+    padding: 20px; /* Adds internal spacing */
+    text-align: center; /* Centres card content */
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08); /* Adds card shadow */
+
+    transition: transform 0.2s; /* Makes hover animation smooth */
+}
+
+/* Moves card slightly upwards on hover */
+.pokemon-card:hover {
+    transform: translateY(-5px); /* Moves card upwards by 5px */
+}
+
+/* Styles Pokémon images */
+.pokemon-card img {
+    width: 150px; /* Sets image width */
+    height: 150px; /* Sets image height */
+    object-fit: contain; /* Prevents image distortion */
+}
+
+/* Styles Pokémon names */
+.pokemon-card h2 {
+    margin: 12px 0; /* Adds vertical spacing */
+    text-transform: capitalize; /* Capitalises first letter of each word */
+    font-size: 22px; /* Sets heading size */
+}
+
+/* Styles Pokémon ID */
+.pokemon-id {
+    color: #888; /* Sets grey text colour */
+    font-size: 13px; /* Sets smaller text size */
+}
+
+/* Container holding Pokémon types */
+.types {
+    display: flex; /* Uses flexbox */
+    justify-content: center; /* Centres type badges */
+    gap: 8px; /* Adds space between badges */
+    margin: 12px 0; /* Adds vertical spacing */
+    flex-wrap: wrap; /* Allows badges to move to next line */
+}
+
+/* Styles individual type badges */
+.type {
+    background-color: #ef5350; /* Sets red background */
+    color: white; /* Makes text white */
+    padding: 5px 12px; /* Adds internal spacing */
+    border-radius: 20px; /* Creates rounded badges */
+    font-size: 12px; /* Sets smaller text size */
+    text-transform: capitalize; /* Capitalises type name */
+}
+
+/* Styles Pokémon height, weight and experience */
+.details {
+    margin-top: 15px; /* Adds space above details */
+    font-size: 14px; /* Sets text size */
+    color: #555; /* Sets text colour */
+    line-height: 1.8; /* Adds vertical space between lines */
+}
+
+/* Applies these styles on smaller screens */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 28px; /* Reduces heading size on mobile */
+    }
+
+    .controls {
+        flex-direction: column; /* Stacks input elements vertically */
+        align-items: stretch; /* Makes children fill available width */
+    }
+
+    input, select, button {
+        width: 100%; /* Makes inputs and button full width */
+    }
+
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html> <!-- Tells the browser that we are using HTML5 -->
+<html lang="en"> <!-- Root element of our HTML page -->
+
+<head> <!-- Contains information about the webpage -->
+
+    <meta charset="UTF-8"> <!-- Supports different characters and symbols -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Makes website responsive on mobile -->
+
+    <title>The Pokémon</title> <!-- Title displayed on the browser tab -->
+
+    <link rel="stylesheet" href="style.css"> <!-- Connects our external CSS file -->
+
+</head> <!-- End of head section -->
+
+<body> <!-- Everything visible on the webpage goes inside body -->
+
+    <header> <!-- Website heading section -->
+
+        <h1>The Pokémon</h1> <!-- Main heading -->
+
+        <p>Discover your favourite Pokémon!</p> <!-- Small description -->
+
+    </header> <!-- End of header -->
+
+
+    <div class="container"> <!-- Main container holding all website content -->
+
+        <div class="controls"> <!-- Section containing user input fields -->
+
+            <div class="input-group"> <!-- First input group -->
+
+                <label for="pokemon-count">Number of Pokémon</label> <!-- Label for number input -->
+
+                <input
+                    type="number"
+                    id="pokemon-count"
+                    placeholder="Enter number"
+                    min="1"
+                    max="30"
+                    value="6"
+                > <!-- Takes the number of Pokémon the user wants -->
+
+            </div> <!-- End of first input group -->
+
+
+            <div class="input-group"> <!-- Second input group -->
+
+                <label for="pokemon-category">Pokémon Category</label> <!-- Label for category selection -->
+
+                <select id="pokemon-category"> <!-- Dropdown menu for selecting Pokémon type -->
+
+                    <option value="all">All Pokémon</option> <!-- Shows Pokémon from all categories -->
+
+                    <option value="fire">Fire</option> <!-- Fire type -->
+                    <option value="water">Water</option> <!-- Water type -->
+                    <option value="grass">Grass</option> <!-- Grass type -->
+                    <option value="electric">Electric</option> <!-- Electric type -->
+                    <option value="psychic">Psychic</option> <!-- Psychic type -->
+                    <option value="ice">Ice</option> <!-- Ice type -->
+                    <option value="dragon">Dragon</option> <!-- Dragon type -->
+                    <option value="dark">Dark</option> <!-- Dark type -->
+                    <option value="fairy">Fairy</option> <!-- Fairy type -->
+                    <option value="fighting">Fighting</option> <!-- Fighting type -->
+                    <option value="poison">Poison</option> <!-- Poison type -->
+                    <option value="ground">Ground</option> <!-- Ground type -->
+                    <option value="flying">Flying</option> <!-- Flying type -->
+                    <option value="bug">Bug</option> <!-- Bug type -->
+                    <option value="rock">Rock</option> <!-- Rock type -->
+                    <option value="ghost">Ghost</option> <!-- Ghost type -->
+                    <option value="steel">Steel</option> <!-- Steel type -->
+                    <option value="normal">Normal</option> <!-- Normal type -->
+
+                </select> <!-- End of dropdown -->
+
+            </div> <!-- End of second input group -->
+
+
+            <button id="search-btn">Find Pokémon</button> <!-- Button that starts the API search -->
+
+        </div> <!-- End of controls section -->
+
+
+        <p id="message">Select a category and find your Pokémon!</p> <!-- Displays loading, error or success messages -->
+
+
+        <div id="pokemon-container"></div> <!-- JavaScript will dynamically insert Pokémon cards here -->
+
+    </div> <!-- End of main container -->
+
+
+    <script src="script.js"></script> <!-- Connects JavaScript file; placed at the end so HTML loads first -->
+
+</body> <!-- End of visible webpage -->
+
+</html> <!-- End of HTML document -->
