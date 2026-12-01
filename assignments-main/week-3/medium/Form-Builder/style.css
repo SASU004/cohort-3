@@ -1,0 +1,218 @@
+/* Selects every HTML element */
+* {
+    margin: 0; /* Removes default outer spacing */
+    padding: 0; /* Removes default inner spacing */
+    box-sizing: border-box; /* Includes padding and border in element dimensions */
+    font-family: Arial, sans-serif; /* Sets default font */
+}
+
+/* Styles the entire webpage */
+body {
+    background-color: #f4f5f9; /* Sets light grey background */
+    color: #222; /* Sets default text colour */
+    min-height: 100vh; /* Makes body at least screen height */
+}
+
+/* Website header */
+header {
+    background-color: #5146e5; /* Sets purple background */
+    color: white; /* Makes text white */
+    text-align: center; /* Centres header content */
+    padding: 30px 15px; /* Adds internal spacing */
+}
+
+/* Main heading */
+header h1 {
+    font-size: 32px; /* Sets heading size */
+    margin-bottom: 8px; /* Adds space below heading */
+}
+
+/* Header description */
+header p {
+    font-size: 15px; /* Sets paragraph size */
+    color: #e0e0ff; /* Sets light purple text */
+}
+
+/* Main container holding both sections */
+.container {
+    max-width: 1150px; /* Limits maximum width */
+    margin: 40px auto; /* Centres container horizontally */
+    padding: 0 20px; /* Adds horizontal spacing */
+
+    display: grid; /* Uses CSS Grid for layout */
+    grid-template-columns: 1fr 1.5fr; /* Preview section gets more width */
+    gap: 25px; /* Adds space between sections */
+    align-items: start; /* Aligns sections at the top */
+}
+
+/* Common styling for both sections */
+.builder-section,
+.preview-section {
+    background-color: white; /* Sets white background */
+    padding: 25px; /* Adds internal spacing */
+    border-radius: 12px; /* Rounds corners */
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07); /* Adds subtle shadow */
+}
+
+/* Section headings */
+.builder-section h2,
+.preview-section h2 {
+    font-size: 22px; /* Sets heading size */
+    margin-bottom: 8px; /* Adds space below heading */
+}
+
+/* Section descriptions */
+.section-description {
+    color: #777; /* Sets grey text */
+    font-size: 14px; /* Sets smaller font */
+    margin-bottom: 25px; /* Adds space below description */
+}
+
+/* Groups labels and inputs */
+.input-group {
+    display: flex; /* Uses flexbox */
+    flex-direction: column; /* Places label above input */
+    gap: 9px; /* Adds space between label and input */
+    margin-bottom: 22px; /* Adds space between input groups */
+}
+
+/* Input labels */
+.input-group label {
+    font-size: 14px; /* Sets label size */
+    font-weight: bold; /* Makes labels bold */
+}
+
+/* Text inputs and dropdown */
+input,
+select {
+    width: 100%; /* Takes full available width */
+    padding: 12px; /* Adds internal spacing */
+    border: 1px solid #ddd; /* Adds light border */
+    border-radius: 7px; /* Rounds corners */
+    font-size: 14px; /* Sets text size */
+    outline: none; /* Removes default outline */
+    background-color: white; /* Sets white background */
+}
+
+/* Changes border when input is selected */
+input:focus,
+select:focus {
+    border-color: #5146e5; /* Highlights selected input */
+}
+
+/* Helper text below options input */
+.input-group small {
+    color: #888; /* Sets grey text */
+    font-size: 12px; /* Sets smaller font */
+    line-height: 1.5; /* Improves readability */
+}
+
+/* Add field button */
+button {
+    background-color: #5146e5; /* Sets purple background */
+    color: white; /* Sets white text */
+    border: none; /* Removes default border */
+    padding: 13px 20px; /* Adds internal spacing */
+    border-radius: 7px; /* Rounds corners */
+    font-size: 14px; /* Sets text size */
+    font-weight: bold; /* Makes text bold */
+    cursor: pointer; /* Changes cursor to pointer */
+    transition: 0.2s; /* Makes hover animation smooth */
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #3930b8; /* Darkens button */
+}
+
+/* Preview header */
+.preview-header {
+    display: flex; /* Places heading and count side by side */
+    justify-content: space-between; /* Pushes count to the right */
+    align-items: center; /* Vertically aligns content */
+    gap: 10px; /* Adds spacing */
+}
+
+/* Field count badge */
+#field-count {
+    background-color: #eeedff; /* Light purple background */
+    color: #5146e5; /* Purple text */
+    padding: 7px 12px; /* Adds internal spacing */
+    border-radius: 20px; /* Creates rounded badge */
+    font-size: 12px; /* Sets smaller font */
+    font-weight: bold; /* Makes text bold */
+    white-space: nowrap; /* Prevents text from wrapping */
+}
+
+/* Preview area */
+#form-preview {
+    min-height: 250px; /* Gives preview a minimum height */
+    border: 2px dashed #ddd; /* Adds dashed border */
+    border-radius: 9px; /* Rounds corners */
+    padding: 20px; /* Adds internal spacing */
+}
+
+/* Empty preview message */
+#empty-message {
+    color: #999; /* Sets grey text */
+    text-align: center; /* Centres message */
+    margin-top: 85px; /* Vertically positions message */
+    font-size: 14px; /* Sets text size */
+}
+
+/* Individual field container */
+.preview-field {
+    background-color: #fafaff; /* Sets slightly tinted background */
+    border: 1px solid #e8e7ff; /* Adds light purple border */
+    border-radius: 8px; /* Rounds corners */
+    padding: 16px; /* Adds internal spacing */
+    margin-bottom: 15px; /* Adds space between fields */
+}
+
+/* Removes bottom margin from last field */
+.preview-field:last-child {
+    margin-bottom: 0; /* Removes unnecessary bottom spacing */
+}
+
+/* Field label */
+.preview-field label {
+    display: block; /* Places label on its own line */
+    font-size: 14px; /* Sets label size */
+    font-weight: bold; /* Makes label bold */
+    margin-bottom: 12px; /* Adds space below label */
+}
+
+/* Text input inside preview */
+.preview-field input[type="text"] {
+    background-color: white; /* Sets white background */
+}
+
+/* Checkbox and radio option labels */
+.option-label {
+    display: flex !important; /* Places input and text side by side */
+    align-items: center; /* Vertically aligns input and text */
+    gap: 9px; /* Adds space between input and text */
+    font-weight: normal !important; /* Removes bold styling */
+    margin-bottom: 10px !important; /* Adds space between options */
+    cursor: pointer; /* Shows pointer on hover */
+}
+
+/* Checkbox and radio inputs */
+.option-label input {
+    width: auto; /* Uses natural input width */
+    cursor: pointer; /* Shows pointer on hover */
+    accent-color: #5146e5; /* Sets purple selection colour */
+}
+
+/* Mobile responsiveness */
+@media (max-width: 750px) {
+
+    .container {
+        grid-template-columns: 1fr; /* Stacks builder and preview vertically */
+    }
+
+    header h1 {
+        font-size: 27px; /* Reduces heading size */
+    }
+
+}

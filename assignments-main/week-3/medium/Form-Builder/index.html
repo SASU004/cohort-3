@@ -1,0 +1,126 @@
+<!DOCTYPE html> <!-- Tells the browser that we are using HTML5 -->
+<html lang="en"> <!-- Root element of the webpage -->
+
+<head> <!-- Contains webpage information -->
+
+    <meta charset="UTF-8"> <!-- Supports different characters -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Makes the page responsive -->
+
+    <title>Form Builder</title> <!-- Browser tab title -->
+
+    <link rel="stylesheet" href="style.css"> <!-- Connects our CSS file -->
+
+</head> <!-- End of head -->
+
+
+<body> <!-- Visible webpage content starts here -->
+
+    <header> <!-- Website header -->
+
+        <h1>Form Builder</h1> <!-- Main heading -->
+
+        <p>Create your own custom forms with ease.</p> <!-- Header description -->
+
+    </header> <!-- End of header -->
+
+
+    <main class="container"> <!-- Main content container -->
+
+
+        <!-- LEFT SECTION: Form creation controls -->
+
+        <section class="builder-section"> <!-- Section where users create fields -->
+
+            <h2>Build Your Form</h2> <!-- Section heading -->
+
+            <p class="section-description">Add fields to your form using the options below.</p> <!-- Instructions -->
+
+
+            <div class="input-group"> <!-- Field label input group -->
+
+                <label for="field-label">Field Label</label> <!-- Label for field name -->
+
+                <input
+                    type="text"
+                    id="field-label"
+                    placeholder="Enter field name"
+                > <!-- Takes the name of the field -->
+
+            </div> <!-- End of field label group -->
+
+
+            <div class="input-group"> <!-- Input type selection group -->
+
+                <label for="field-type">Input Type</label> <!-- Label for dropdown -->
+
+                <select id="field-type"> <!-- Dropdown to select input type -->
+
+                    <option value="text">Text Input</option> <!-- Text input option -->
+
+                    <option value="checkbox">Checkbox</option> <!-- Checkbox option -->
+
+                    <option value="radio">Radio Button</option> <!-- Radio button option -->
+
+                </select> <!-- End of dropdown -->
+
+            </div> <!-- End of input type group -->
+
+
+            <div class="input-group"> <!-- Options input group -->
+
+                <label for="field-options">Options</label> <!-- Label for options -->
+
+                <input
+                    type="text"
+                    id="field-options"
+                    placeholder="Example: HTML, CSS, JavaScript"
+                > <!-- Takes checkbox/radio options separated by commas -->
+
+                <small>Only required for checkboxes and radio buttons. Separate options using commas.</small> <!-- Helper text -->
+
+            </div> <!-- End of options group -->
+
+
+            <button id="add-field-btn">+ Add Field</button> <!-- Adds the field to preview -->
+
+
+        </section> <!-- End of builder section -->
+
+
+        <!-- RIGHT SECTION: Form preview -->
+
+        <section class="preview-section"> <!-- Section displaying the generated form -->
+
+            <div class="preview-header"> <!-- Preview heading container -->
+
+                <div> <!-- Groups heading and description -->
+
+                    <h2>Form Preview</h2> <!-- Preview heading -->
+
+                    <p class="section-description">Your form will appear here.</p> <!-- Preview description -->
+
+                </div>
+
+                <span id="field-count">0 Fields</span> <!-- Displays number of added fields -->
+
+            </div> <!-- End of preview header -->
+
+
+            <div id="form-preview"> <!-- JavaScript will insert fields inside this div -->
+
+                <p id="empty-message">Your form is empty. Add a field to get started!</p> <!-- Default message -->
+
+            </div> <!-- End of form preview -->
+
+
+        </section> <!-- End of preview section -->
+
+
+    </main> <!-- End of main container -->
+
+
+    <script src="script.js"></script> <!-- Connects JavaScript file -->
+
+</body> <!-- End of body -->
+
+</html> <!-- End of HTML document -->
