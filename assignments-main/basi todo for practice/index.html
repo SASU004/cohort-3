@@ -16,11 +16,21 @@
     const inputel = document.querySelector("input");
     const value = inputel.value;
 
-    const newdiv = document.createElement("div");
-    newdiv.innerHTML="<div>"+value+"</div><button onclick='deleteTodo("+ctr+")'>dlete</button>";
-    newdiv.setAttribute("id",ctr);
+    // const newdiv = document.createElement("div");
+    // newdiv.innerHTML="<div>"+value+"</div> <button onclick='deleteTodo("+ctr+")'>dlete</button>";
+
+    const spanEl=document.createElement("span");
+    const buttonEl=document.createElement("button");
+    spanEl.innerHTML=value;
+    buttonEl.innerHTML="Delete";
+
+    const divEl=document.createElement("div");
+    divEl.appendChild(spanEl);
+    divEl.appendChild(buttonEl);
+    // newdiv.setAttribute("id",ctr);
     ctr=ctr+1;
-    document.body.appendChild(newdiv);
+    // document.body.appendChild(newdiv);
+    document.body.appendChild(divEl);
     
   }
 </script>
